@@ -1,0 +1,15 @@
+<div class="checkout">
+  <h2 class="section-title">Checkout</h2>
+
+  <div class="summary">
+    <p>Sous-total : <strong>{{sousTotal}}</strong></p>
+    <p>Réduction : <strong>{{reduction}} €</strong></p>
+    <p>TVA (20%) : <strong>{{tva}} €</strong></p>
+    <h3>Total : <strong>{{total}} €</strong></h3>
+  </div>
+
+  <div class="coupon-box">
+    <input type="text" [(ngModel)]="codeCoupon" placeholder="Code coupon" >
+    <button class="btn-apply" (click)="applyCoupon()" >Appliquer</button>
+  </div>
+</div>

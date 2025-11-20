@@ -1,0 +1,111 @@
+.checkout {
+  flex: 1;
+  padding: 25px;
+  background: linear-gradient(135deg, #ffffff, #f8f9ff);
+  border-left: 1px solid #d7d7d7;
+  min-width: 300px;
+  border-radius: 0 15px 15px 0;
+  box-shadow: -3px 0 10px rgba(0, 0, 0, 0.06);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Animation légère */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(15px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.checkout h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #2a2a2a;
+  text-align: center;
+}
+
+.summary {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+}
+
+.summary p,
+.summary h3 {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.summary h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+/* Coupon input */
+.coupon-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.coupon-box input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #c8c8c8;
+  background: #f9f9f9;
+  transition: 0.3s;
+  font-size: 0.95rem;
+}
+
+.coupon-box input:focus {
+  outline: none;
+  border-color: #1976D2;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15);
+}
+
+/* Bouton appliquer */
+.btn-apply {
+  background: #1976D2;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-apply:hover {
+  background: #0f5db7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(25, 118, 210, 0.3);
+}
+
+/* Bouton valider commande */
+.btn-checkout {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  font-size: 1.1rem;
+  background: #28a745;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-checkout:hover {
+  background: #1e8e38;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(40, 167, 69, 0.25);
+}

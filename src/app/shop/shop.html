@@ -1,0 +1,25 @@
+<div class="shop-container">
+  <app-product *ngFor="let p of produits"
+     [product]="p"
+     (ajouter) = "ajouterAuPanier($event)"
+  >
+
+  </app-product>
+    
+  <app-panier
+     [panier] = "panierOfProducts"
+     (retirer)="retirerDuPanier($event)" >
+
+  </app-panier>
+
+  <app-checkout
+    [panier]="panierOfProducts" 
+    [coupon]="coupon" 
+    [sousTotal]="getSousTotal()" 
+    [reduction]="getReduction()" 
+    [tva]="getTVA()" 
+    [total]="getTotal()" 
+    (appliquerCoupon)="appliquerCoupon($event)"
+    >
+  </app-checkout>
+</div>

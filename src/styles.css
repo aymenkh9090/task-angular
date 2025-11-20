@@ -1,1 +1,32 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f4f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.app-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.main-layout {
+  display: flex;
+  gap: 30px;
+}
+
+footer {
+  margin-top: 40px;
+}

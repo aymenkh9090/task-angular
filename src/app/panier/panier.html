@@ -1,0 +1,24 @@
+<div class="cart">
+  <h2 class="section-title">Panier</h2>
+
+  @if (panier.length===0) {
+<div  class="empty">
+    Votre panier est vide.
+  </div>
+  }
+  
+  @if (panier.length>0) {
+<div class="cart" style="flex:1;">
+  <h2>Panier</h2>
+  <div *ngFor="let article of panier" >
+    <p>{{article.produit.nom}} x {{article.quantite}}</p>
+    <p>Prix: {{article.produit.prix * article.quantite}} €</p>
+    <button (click)="retirerArticle(article)">Retirer</button>
+  </div>
+</div>
+  }
+
+  
+
+
+</div>
